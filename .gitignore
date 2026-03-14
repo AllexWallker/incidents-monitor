@@ -1,0 +1,20 @@
+# Backend ignore
+venv/
+__pycache__/
+*.pyc
+.env
+incidents.db
+
+# Frontend ignore
+node_modules/
+dist/
+build/
+
+# Build output
+dist/
+build/
+*.tgz
+
+#  Claude files
+CLAUDE.MD
+.claude/
