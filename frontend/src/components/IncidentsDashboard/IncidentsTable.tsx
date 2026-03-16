@@ -92,7 +92,7 @@ export const IncidentsTable = ({
 
       <div className="flex items-center justify-between mt-4 text-sm text-gray-600">
         <span>
-          {data.total} total · showing {data.total === 0 ? 0 : data.offset + 1}–
+          {data.total} total · showing {data.total === 0 ? 0 : data.offset + 1}-
           {data.offset + data.incidents.length}
         </span>
         <div className="flex items-center gap-3">
